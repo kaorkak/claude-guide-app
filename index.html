@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude 使い方ガイド</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Claude 使い方ガイド</span>
+      </div>
+      <p class="header-sub">コワーク・Claude Code・チャット・プロジェクトなど、Claude全般の疑問を解決</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="質問を検索... 例:「プロジェクトとは」「コワークの使い方」"
+          autocomplete="off"
+        />
+        <button id="clearBtn" class="clear-btn" style="display:none">✕</button>
+      </div>
+      <div id="searchResults" class="search-results" style="display:none"></div>
+    </section>
+
+    <section class="categories">
+      <button class="cat-btn active" data-cat="all">すべて</button>
+      <button class="cat-btn" data-cat="chat">💬 チャット</button>
+      <button class="cat-btn" data-cat="project">📁 プロジェクト</button>
+      <button class="cat-btn" data-cat="cowork">🤝 コワーク</button>
+      <button class="cat-btn" data-cat="claudecode">⌨️ Claude Code</button>
+      <button class="cat-btn" data-cat="memory">🧠 メモリ</button>
+      <button class="cat-btn" data-cat="skill">⚡ スキル</button>
+      <button class="cat-btn" data-cat="other">🔧 その他</button>
+    </section>
+
+    <section class="faq-list" id="faqList"></section>
+  </main>
+
+  <footer>
+    <p>このガイドはClaude全般の使い方をまとめたものです。情報は随時更新されます。</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
